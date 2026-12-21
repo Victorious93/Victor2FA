@@ -16,7 +16,7 @@
 
 ## What it is
 
-VictorAuth is Don Victor's own authenticator app. It makes one-time login codes (TOTP and HOTP) for your accounts, keeps them in an encrypted vault on your phone, and works with no account and no cloud.
+VictorAuth is Victorious's own authenticator app. It makes one-time login codes (TOTP and HOTP) for your accounts, keeps them in an encrypted vault on your phone, and works with no account and no cloud.
 
 It is a fork of **[Aegis Authenticator](https://github.com/beemdevelopment/Aegis)** by Beem Development, made into a Victorious fleet app. Aegis does all the hard security work. VictorAuth adds the Victorious look and its own app id.
 
@@ -84,7 +84,7 @@ Then open a pull request. The files VictorAuth changed are: `app/build.gradle`, 
 - **Aegis Authenticator** is made by [Beem Development](https://github.com/beemdevelopment/Aegis) and its contributors. All the upstream copyright notices are kept.
 - VictorAuth is licensed under the **GNU General Public License v3.0**, the same as Aegis. See [LICENSE](LICENSE).
 - The Aegis name and icon belong to their authors. VictorAuth is not made by or endorsed by Beem Development.
-- Victorious changes by Victorious (Don Victor, Team Victorious).
+- Victorious changes by Victorious (Team Victorious).
 
 ## Safety note
 

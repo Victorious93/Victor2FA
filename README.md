@@ -46,6 +46,27 @@ VictorAuth has no light theme. You can pick Dark (default), AMOLED, System or Sy
 
 For how the vault is protected, read [docs/vault.md](docs/vault.md). Common questions are in [FAQ.md](FAQ.md).
 
+## Back up and restore
+
+Your codes live only on your phone, so keep an encrypted backup somewhere else. VictorAuth uses Aegis's backup format unchanged, so VictorAuth and Aegis backups open in either app.
+
+**Before you start:** backups are encrypted only when the vault is encrypted. Turn that on in **Settings > Security > Encryption** and set a password. You can also set a separate backup password in **Settings > Security > Backup & Export**.
+
+**Make a backup**
+
+- **One time:** **Settings > Import & Export > Export**, pick **VictorAuth / Aegis (.JSON)**, leave **Encrypt the vault** on, and save the file (for example to a USB stick or your PC).
+- **Automatic:** **Settings > Backups > Automatically back up the vault**, then pick a folder. VictorAuth writes an encrypted `aegis-backup` file there after changes (one file, or a set of dated copies, as you choose). Copy that folder off the phone now and then.
+
+**Restore on a new phone**
+
+1. Install VictorAuth and copy your backup file onto the phone.
+2. Go to **Settings > Import & Export > Import from file** and pick **Aegis / VictorAuth**.
+3. Choose the file and enter the vault or backup password.
+
+How the encryption works: scrypt turns your password into a key, and AES-256-GCM encrypts the vault, so a wrong password or a changed file is refused rather than decrypted. Details are in [docs/vault.md](docs/vault.md). An unencrypted export is possible but stores your 2FA secrets in plain text, so avoid it.
+
+The export file names still start with `aegis-` on purpose: the backup rotation finds old backups by that prefix, and keeping it lets VictorAuth read backups made before this fork.
+
 ## Standalone
 
 VictorAuth runs on its own. It does not need any other Victorious app.

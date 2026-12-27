@@ -31,7 +31,7 @@
     <string name="pref_section_security_title">Security</string>
     <string name="pref_section_security_summary">Configure encryption, biometric unlock, auto lock and other security settings.</string>
     <string name="pref_section_import_export_title">Import &amp; Export</string>
-    <string name="pref_section_import_export_summary">Import backups of Aegis or other authenticator apps. Create manual exports of your Aegis vault.</string>
+    <string name="pref_section_import_export_summary">Import VictorAuth or Aegis backups, or backups of other authenticator apps. Create manual exports of your VictorAuth vault.</string>
     <string name="pref_section_audit_log_title">Audit log</string>
     <string name="pref_section_audit_log_summary">Find a list of all reported important events that happened within the app.</string>
     <string name="pref_section_backups_title">Backups</string>
@@ -152,10 +152,10 @@
 
     <string name="export_encrypted">Encrypt the vault</string>
     <string name="export_help">This action will export the vault out of VictorAuth\'s internal storage. Select the format you\'d like your export to be in:</string>
-    <string name="export_warning_unencrypted">You are about to export an unencrypted copy of your Aegis vault. <b>This is not recommended</b>.</string>
+    <string name="export_warning_unencrypted">You are about to export an unencrypted copy of your VictorAuth vault. <b>This is not recommended</b>.</string>
     <string name="export_warning_password">Exports are encrypted using a separate password configured in Security settings.</string>
     <string name="understand_risk_accept">I understand the risk</string>
-    <string name="export_format_aegis">Aegis (.JSON)</string>
+    <string name="export_format_aegis">VictorAuth / Aegis (.JSON)</string>
     <string name="export_format_google_auth_uri">Text file (.TXT)</string>
     <string name="export_format_html">Web page (.HTML)</string>
     <string name="export_format_hint">Export format</string>
@@ -166,7 +166,7 @@
         <item quantity="other">%d groups selected</item>
     </plurals>
     <string name="export_no_groups_selected">No groups selected to export</string>
-    <string name="export_html_title" comment="The title of an HTML export document">Aegis Authenticator Export</string>
+    <string name="export_html_title" comment="The title of an HTML export document">VictorAuth Export</string>
 
     <string name="choose_authentication_method">Security</string>
     <string name="authentication_method_explanation">VictorAuth is a security-focused 2FA app. Tokens are stored in a vault, that can optionally be encrypted with a password of your choosing. If an attacker obtains your encrypted vault file, they will not be able to access the contents without knowing the password.\n\nWe\'ve preselected the option that we think would fit best for your device.</string>
@@ -547,14 +547,14 @@
     <string name="pref_panic_trigger_title">Delete vault on panic trigger</string>
     <string name="pref_panic_trigger_summary">Delete vault when a panic trigger is received from Ripple</string>
 
-    <string name="import_vault">Import Aegis vault</string>
+    <string name="import_vault">Import VictorAuth or Aegis vault</string>
     <string name="import_vault_hint">Want to import from a different 2FA app? Complete the setup first and then head over to the settings menu.</string>
     <plurals name="import_duplicate_toast">
         <item quantity="one">Unchecked %d potential duplicate. Please review the list of entries.</item>
         <item quantity="other">Unchecked %d potential duplicates. Please review the list of entries.</item>
     </plurals>
     <string name="importer_help_2fas">Supply a 2FAS Authenticator backup file.</string>
-    <string name="importer_help_aegis">Supply an Aegis export/backup file.</string>
+    <string name="importer_help_aegis">Supply a VictorAuth or Aegis export or backup file (file names start with aegis-export or aegis-backup).</string>
     <string name="importer_help_authenticator_plus">Supply an Authenticator Plus export file obtained through <b>Settings -> Backup &amp; Restore -> Export as Text and HTML</b>.</string>
     <string name="importer_help_authy">Supply a copy of <b>/data/data/com.authy.authy/shared_prefs/com.authy.storage.tokens.authenticator.xml</b>, located in the internal storage directory of Authy.</string>
     <string name="importer_help_andotp">Supply an andOTP export/backup file.</string>

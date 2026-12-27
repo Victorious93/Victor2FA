@@ -67,6 +67,17 @@ How the encryption works: scrypt turns your password into a key, and AES-256-GCM
 
 The export file names still start with `aegis-` on purpose: the backup rotation finds old backups by that prefix, and keeping it lets VictorAuth read backups made before this fork.
 
+**Keep a copy on your PC or home server**
+
+VictorAuth has no internet permission, so it never sends anything over the network itself. To keep a copy off the phone, let a sync app move the already-encrypted backup file:
+
+1. Install a folder sync app you trust, such as Syncthing, on the phone and on your PC or home server, and pair them over your home network or your own VPN.
+2. Create a folder on the phone that the sync app shares with the PC.
+3. In VictorAuth, set **Settings > Backups > Backup location** to that folder.
+4. To restore, copy the newest `aegis-backup` file to the new phone and use **Import from file** as above.
+
+The file is encrypted on the phone before the sync app sees it, and your password and keys never leave the phone, so the PC or server only holds a file it cannot read. Keep the vault password strong, because anyone who gets the file can try to guess it.
+
 ## Standalone
 
 VictorAuth runs on its own. It does not need any other Victorious app.

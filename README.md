@@ -121,3 +121,7 @@ Then open a pull request. The files VictorAuth changed are: `app/build.gradle`, 
 ## Safety note
 
 An authenticator guards your logins. Keep encrypted backups of your vault somewhere safe, and test restoring one. If you lose the vault and the backup, the codes are gone.
+
+## Security checks
+
+`.github/workflows/security-scan.yml` scans for committed secrets (gitleaks, full git history) and known-vulnerable dependencies (osv-scanner, plus direct Gradle dependencies) on every pull request, on pushes to `master` and weekly. It is report-only: findings show as warnings and in the run summary, with secret values redacted, and never block a merge.

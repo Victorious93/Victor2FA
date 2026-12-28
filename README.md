@@ -125,3 +125,5 @@ An authenticator guards your logins. Keep encrypted backups of your vault somewh
 ## Security checks
 
 `.github/workflows/security-scan.yml` scans for committed secrets (gitleaks, full git history) and known-vulnerable dependencies (osv-scanner, plus direct Gradle dependencies) on every pull request, on pushes to `master` and weekly. It is report-only: findings show as warnings and in the run summary, with secret values redacted, and never block a merge.
+
+The first scan flagged a high-severity BouncyCastle advisory (fixed in 1.85), so `org.bouncycastle:bcprov-jdk18on` was raised from 1.80 to 1.87.

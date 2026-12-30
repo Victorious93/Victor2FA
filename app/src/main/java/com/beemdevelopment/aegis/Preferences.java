@@ -242,7 +242,7 @@ public class Preferences {
 
     public Theme getCurrentTheme() {
         Theme theme = Theme.fromInteger(_prefs.getInt("pref_current_theme", Theme.DARK.ordinal()));
-        // VictorAuth: the Light theme is removed, so a stored Light choice becomes Dark.
+        // Victor2FA: the Light theme is removed, so a stored Light choice becomes Dark.
         if (theme == Theme.LIGHT) {
             theme = Theme.DARK;
         }

@@ -1,4 +1,4 @@
-# AGENTS.md — VictorAuth
+# AGENTS.md — Victor2FA (formerly VictorAuth)
 
 One living guide for every coding agent (Codex, ChatGPT, Claude, Cursor, Grok Bot and others) working in this repo.
 It is the only agent-collaboration file in this repo. Read it before starting, and update it when you finish:
@@ -58,6 +58,7 @@ Keep this section current: check off or remove items when they ship, and add new
 
 Running dated log. Newest at top. Add an entry every time a feature ships, new code lands, or a PR merges.
 
+- 2026-12-30 — Claude: app renamed from VictorAuth to Victor2FA (owner's pick). Changed the display name in strings, launcher titles (release and debug), README and code comments. The app id `com.victorious.victorauth`, the Java package, the backup format and `aegis-` file names are unchanged, so installed copies keep updating and old backups still open. Fleet Guide: flag "VictorAuth is now Victor2FA". Checked in CI only, not tried on a phone.
 - 2026-12-28 — Claude: `org.bouncycastle:bcprov-jdk18on` was raised from 1.80 to 1.87 to clear a high-severity advisory the new security scan reported (fixed in 1.85). Build checked in CI only, not tried on a phone.
 - 2026-12-27 — Claude: README "Back up and restore" gained steps for keeping the encrypted backup on a PC or home server with a folder sync app (no internet permission added). Fleet Guide: flag "VictorAuth: back up and restore, and syncing the backup".
 - 2026-12-27 — Claude: PR #6 merged. Leftover Aegis labels in export and import renamed to VictorAuth (export format, importer name, warnings, HTML export title), and the README got a "Back up and restore" section. Backup format, encryption and `aegis-` file prefixes unchanged. CI build and emulator tests green (one OverallTest run failed on the entry list screen and passed on its one re-run; the diff only touches strings). Not tried on a phone.

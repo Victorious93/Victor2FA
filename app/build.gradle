@@ -17,7 +17,8 @@ def getGitBranch = { -> return getCmdOutput(["git", "rev-parse", "--abbrev-ref",
 
 // Java/Kotlin source namespace. Kept as upstream Aegis so merges from upstream stay small.
 def packageName = "com.beemdevelopment.aegis"
-// VictorAuth install id, so it installs beside the real Aegis.
+// Install id, so it installs beside the real Aegis. It keeps the old VictorAuth name on purpose:
+// changing it would stop installed copies from updating.
 def appId = "com.victorious.victorauth"
 def fileProviderAuthority = "${appId}.fileprovider"
 def fileProviderAuthorityDebug = "${appId}.debug.fileprovider"
@@ -74,7 +75,7 @@ android {
         debug {
             applicationIdSuffix ".debug"
             manifestPlaceholders = [
-                title: "VictorAuth Dev",
+                title: "Victor2FA Dev",
                 iconName: "ic_launcher_debug",
                 fileProviderAuthority: "${fileProviderAuthorityDebug}"
             ]
@@ -83,7 +84,7 @@ android {
         }
         release {
             manifestPlaceholders = [
-                title: "VictorAuth",
+                title: "Victor2FA",
                 iconName: "ic_launcher",
                 fileProviderAuthority: "${fileProviderAuthority}"
             ]

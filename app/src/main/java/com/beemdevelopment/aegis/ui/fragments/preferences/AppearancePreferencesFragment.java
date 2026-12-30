@@ -183,7 +183,7 @@ public class AppearancePreferencesFragment extends PreferencesFragment {
         }
     }
 
-    // VictorAuth: the picker lists Dark, AMOLED, System, System (AMOLED). Light is not offered.
+    // Victor2FA: the picker lists Dark, AMOLED, System, System (AMOLED). Light is not offered.
     private static final Theme[] THEME_CHOICES = { Theme.DARK, Theme.AMOLED, Theme.SYSTEM, Theme.SYSTEM_AMOLED };
 
     private static int themeChoiceIndex(Theme theme) {
